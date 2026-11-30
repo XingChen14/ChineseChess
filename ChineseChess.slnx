@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ChineseChess/ChineseChess.vcxproj" Id="6120aa38-5f84-4b38-8e5e-847830c2dc30" />
+</Solution>

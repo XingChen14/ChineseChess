@@ -1,0 +1,429 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2026-11-30 12:22:12",
+  "files": {
+    "C:\\Users\\orimu\\source\\repos\\ChineseChess\\ChineseChess\\ChineseChess.vcxproj": {
+      "before": "7Vptb9s2EO7nAfsPhpAhyYdYjp12xmqraG0vM+a8IG6bLwUKWjrbXCVSJakm2bpfuT+0k0RSlmO3cROlW5sgCCzyeHc83dtzzj9bjx51nl1GYe0DCEk56zr79YZTA+bzgLJZ10nUdK/tPPN+/KFzKvgf4KtaH6YkCdVLImagZNd5kdAwcGrIheHTXKn4F9eV/hwiIusR9QWXfKrqPo/cAD5AyGMQbiQn6TG32Wi0HOReq3WGCqJDwZO4NiITCLuOFtjjbEpniSAKFZQ5MZKv2q0NmR8mAXSdPkyS2cdzylpNcwLPlFh5GU3HLS+mqqQ/ndOQqCkXkZcx6bj2OafAhdweq45/RrkzCIFI+Ix6muprKJhb7/LJwW1thywqsdynVLux3TZUruNaD11y2OwRXeaYMyhcsF5/Y3/7/IKFnATyTW9OGUjY681Byr2IULZqqT6jis4YF+DU3Ltnj8Ep5YQTEdQTWokEfc30llCPBa9EyGjYGxyPB5XwTt9MBCy5oCzgF1WZ6WzwvH80qEeYPyt4zQIkT4QPsv5e+EbC5924F/Z4FNPwjnx5wdn8ODZqpNm4AjkxhfS+1QtCy7LgPuQoiKsWw7nEYk2Z9vVKjZfKqfY+S5Fb6W0YqAsu3s1IBNVeSvAJV8tibhLKuiOq2c7I1iT8sGlZWgjleSmQ716KDuSqxeRhXLmUNIgrFbIUwhXKWgqvCiUtBleFYorQskKuBRb2+oha1FUJnxyGfELCApG87mlI8DoHU95+u97ouNeWNYD4Ha4wdwQ5vkhPdlyzpCk0u8OEBt5fT/abDUJa7b3H0/bB3sEEP7XhMey1D35utxp+M/Bbjb8tKsnOaDZnnKtjzFAyJj54C52Z7LjlPX0AEQ/2PDJHeAb32Es10kt9kiRlk2lS2Ex3zFHMharpe3WdrZ3XPY0jT4ma7745snCxF8d1jTTT/jGWJt+k2KrgW0P4FWCvnELX7a2dEhjb/bi1Y7Tf3e52txdA4bZjUGbpiME7ZaT48ioG73kch9TPQOgSJMu2teleScikjOhEEEFBekok0HGvr+sDRsGXnIcSlPdh/+BxAZnMqibuzYkgvgIxRspXjCJKR96l1bW2/3KzleDq/RluirF1Z5Y7n/MQ0AQzQaKTWNGI/pm9Sv161m5/VcNbGH5/Rv92vBXR/f2Z7Vvx1eFmCbqcmPPDpRI5uFTA0sEiJiyFA0VdLLG+ZoIy2sXSUDo8xmwHQZ6Sb3bC5LjxHHA06Xx5cTAjl+v2wEQu0qLZp2K5XC1Um3qCZKZuLZQouKRSyR2sVBvz2d61JWvEfRJiPeoTRUz9sOXxRqa9jaGWysGDqexwek3DkWWiBzOtN5PxqG/PUCbOSnktDf0jkn4vYoM2nSxjt0tZ1srm1AtpY7PO1riana/pBWzKz4lgmIZH6fcwXva3hb384mLe8CDpuD/C6a3/TndI9tESnArA/I/TNslFobv0zofHrebTt/3Bi1eHT9/2To7HJ6PB05921tDvpkhhNScrKu3R8asYwnw4wpZXq7S8aslHhM0SMoOxIizAIbcnVYBjoCbilmtb+SFsos0w0lhvRNm7wnDjZDK+kviWPJQqsZfsuMWSFXwIDPB7qhwCDHOdU2yiFV67bZRYkNk5IoxOQapChwEjkxDGMMO5tPoNSKzZXl83/Eo8clBbvKnF4ntL9zMBjKiw1dwuQNSSTTdzwF8T5qfGy9w0tQw6rr7xyi37FoZMCYpdh2/IDAhbsWEPWf/OO2D7aAnWOWnu7scP7v79uPsCLjPZYjl9bObq1ts2db6HLPsdZtlSm3Q7xzMZ8j+eYx+y6//JzTebIaj8/4iKVriYDJgRrZ0i6Fnx6pGAnX17/wI=",
+      "after": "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"
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2026-11-30 12:22:12</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\orimu\source\repos\ChineseChess\ChineseChess\ChineseChess.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--tL8x+t5ReglZ9OT8HNr/8X+mx0SKft7Dxuvw+XHl7mk=-->
