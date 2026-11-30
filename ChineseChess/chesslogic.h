@@ -46,6 +46,11 @@ extern "C" {
         PieceData* pieces,
         int id, int turn);
 
+    int __cdecl asmSameColor(
+        PieceData* pieces,
+        int moveId,
+        int killId);
+
     int __cdecl asmChangeTurn(int turn);
 
     int __cdecl asmWhoWin(PieceData* pieces);
@@ -54,6 +59,11 @@ extern "C" {
         PieceData* pieces, int turn);
 
     int __cdecl asmCalcScore(PieceData* pieces);
+    
+    int __cdecl asmGetStoneCountAtLine(
+        PieceData* pieces,
+        int row1, int col1,
+        int row2, int col2);
 }
 
 #endif

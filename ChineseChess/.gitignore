@@ -6,3 +6,40 @@
 # !*/
 
 *.user
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ipch/
+
+# Qt
+GeneratedFiles/
+build/
+build-*/
+*.pro.user*
+.qmake.stash
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# Archivos compilados
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.tlog
+*.idb
+*.log
+*.lst
+
+# Configuracion local
+*.user
+*.suo
+*.VC.db
+*.VC.opendb

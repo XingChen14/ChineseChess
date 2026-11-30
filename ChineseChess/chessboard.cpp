@@ -23,10 +23,19 @@ ChessBoard::~ChessBoard()
     delete ui;
 }
 
-void ChessBoard::init(){
-    for(int i=0; i<32; i++){
-        m_chessPieces[i].init(i);
-    }
+
+void ChessBoard::init()
+{
+    // Arreglo compatible con ensamblador
+    PieceData pieces[32];
+
+    // Inicializar las piezas en ASM
+    asmInit(pieces);
+
+    // Transferir los resultados a Qt
+    importPieces(pieces);
+
+    // Conservar configuracion original
     m_chessSteps.clear();
     m_selectID = -1;
     m_checkedID = -1;
@@ -35,6 +44,7 @@ void ChessBoard::init(){
     m_isOver = false;
     m_isShowStep = false;
 }
+
 
 void ChessBoard::exportPieces(PieceData* pieces)
 {
@@ -49,6 +59,21 @@ void ChessBoard::exportPieces(PieceData* pieces)
 
         pieces[i].type =
             static_cast<int>(m_chessPieces[i].m_emType);
+    }
+}
+
+void ChessBoard::importPieces(const PieceData* pieces)
+{
+    for (int i = 0; i < 32; i++)
+    {
+        m_chessPieces[i].m_row = pieces[i].row;
+        m_chessPieces[i].m_col = pieces[i].col;
+        m_chessPieces[i].m_ID = pieces[i].id;
+        m_chessPieces[i].m_isDead = pieces[i].dead != 0;
+        m_chessPieces[i].m_isRed = pieces[i].red != 0;
+        m_chessPieces[i].m_emType =
+            static_cast<ChessPieces::m_emTYPE>(
+                pieces[i].type);
     }
 }
 
@@ -76,32 +101,46 @@ bool ChessBoard::isDead(int id)
 
 void ChessBoard::killStone(int id)
 {
-    if(id == -1)
-        return;
-    m_chessPieces[id].m_isDead= true;
+    PieceData pieces[32];
+
+    exportPieces(pieces);
+
+    asmKillStone(pieces, id);
+
+    importPieces(pieces);
 }
 
 void ChessBoard::reviveStone(int id)
 {
-    if(id == -1)
-        return;
-    m_chessPieces[id].m_isDead= false;
+    PieceData pieces[32];
+
+    exportPieces(pieces);
+
+    asmReviveStone(pieces, id);
+
+    importPieces(pieces);
 }
 
 void ChessBoard::moveStone(int moveid, int row, int col)
 {
-    m_chessPieces[moveid].m_row= row;
-    m_chessPieces[moveid].m_col= col;
+    PieceData pieces[32];
 
-    m_isRed= !m_isRed;
+    exportPieces(pieces);
+
+    asmMoveStone(pieces, moveid, row, col);
+
+    importPieces(pieces);
+
+    m_isRed = asmChangeTurn(m_isRed) != 0;
 }
 
 bool ChessBoard::sameColor(int moveId, int killId)
 {
-    if(moveId== -1 || killId== -1)
-        return false;
+    PieceData pieces[32];
 
-    return isRed(moveId) == isRed(killId);
+    exportPieces(pieces);
+
+    return asmSameColor(pieces, moveId, killId) != 0;
 }
 
 int ChessBoard::getStoneId(int row, int col)
@@ -115,33 +154,14 @@ int ChessBoard::getStoneId(int row, int col)
 
 int ChessBoard::getStoneCountAtLine(int row1, int col1, int row2, int col2)
 {
-    int ret = 0;
-    if(row1 != row2 && col1 != col2)
-        return -1;
-    if(row1 == row2 && col1 == col2)
-        return -1;
-    if(row1 == row2)
-    {
-        int min  = col1 < col2 ? col1 : col2;
-        int max = col1 < col2 ? col2 : col1;
-        for(int col = min+1; col<max; ++col)
-        {
-            if(getStoneId(row1, col) != -1)
-                ++ret;
-        }
-    }
-    else
-    {
-        int min = row1 < row2 ? row1 : row2;
-        int max = row1 < row2 ? row2 : row1;
-        for(int row = min+1; row<max; ++row)
-        {
-            if(getStoneId(row, col1) != -1)
-                ++ret;
-        }
-    }
+    PieceData pieces[32];
 
-    return ret;
+    exportPieces(pieces);
+
+    return asmGetStoneCountAtLine(
+        pieces,
+        row1, col1,
+        row2, col2);
 }
 
 void ChessBoard::whoWin()
@@ -533,7 +553,11 @@ bool ChessBoard::canMoveBING(int moveId, int killId, int row, int col)
 
 bool ChessBoard::canSelect(int id)
 {
-    return m_isRed == m_chessPieces[id].m_isRed;
+    PieceData pieces[32];
+
+    exportPieces(pieces);
+
+    return asmCanSelect(pieces, id, m_isRed) != 0;
 }
 
 void ChessBoard::mouseReleaseEvent(QMouseEvent *ev)

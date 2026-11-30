@@ -72,6 +72,7 @@ public:
 
 private:
     void exportPieces(PieceData* pieces);
+    void importPieces(const PieceData* pieces);
     bool hongMenFeast();
     bool havePieces(int row, int col);
     void reset();
