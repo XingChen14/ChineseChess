@@ -29,8 +29,10 @@ extern "C" {
 
     int __cdecl asmCanMove(
         PieceData* pieces,
-        int moveId, int killId,
-        int row, int col);
+        int moveId,
+        int killId,
+        int row,
+        int col);
 
     void __cdecl asmMoveStone(
         PieceData* pieces,
@@ -64,6 +66,73 @@ extern "C" {
         PieceData* pieces,
         int row1, int col1,
         int row2, int col2);
+
+    // Reglas de movimiento
+
+    int __cdecl asmCanMoveJIANG(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMoveSHI(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMoveXIANG(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMoveMA(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMoveCHE(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMovePAO(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+
+    int __cdecl asmCanMoveBING(
+        PieceData* pieces, int moveId,
+        int killId, int row, int col);
+    
+    int __cdecl asmIsInCheck(
+        PieceData* pieces, int turn);
+
+    int __cdecl asmCanMoveSafe(
+        PieceData* pieces,
+        int moveId,
+        int killId,
+        int row,
+        int col);
+
+    int __cdecl asmCheckWinner(PieceData* pieces);
+
+    int __cdecl asmHasLegalMove(
+        PieceData* pieces, int turn);
+
+    int __cdecl asmGameResult(
+        PieceData* pieces, int turn);
+
+    int __cdecl asmHongMenFeast(PieceData* pieces);
+
+    int __cdecl asmUndoMove(
+        PieceData* pieces,
+        int moveId,
+        int killId,
+        int rowFrom,
+        int colFrom,
+        int turn);
+
+    int __cdecl asmDoMoveStone(
+        PieceData* pieces,
+        int moveId,
+        int killId,
+        int row,
+        int col,
+        int turn);
+
 }
 
 #endif
